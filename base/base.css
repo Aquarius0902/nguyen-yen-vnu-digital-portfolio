@@ -1,0 +1,22 @@
+/* Plumbing only: no colours, fonts or style of its own. All looks go into design/theme.css. */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:5rem}
+body{margin:0;line-height:1.6;font-family:system-ui,sans-serif;overflow-wrap:break-word}
+img,svg,video,canvas{max-width:100%;height:auto;display:block}
+main{max-width:70rem;margin:auto;padding:1.5rem max(1rem,env(safe-area-inset-left))}
+.skip{position:absolute;left:-999rem}.skip:focus{left:1rem;top:1rem;z-index:99;background:Canvas;color:CanvasText;padding:.5rem 1rem}
+.top nav{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1rem;max-width:70rem;margin:auto;padding:.5rem 1rem}
+.top .brand{margin-right:auto}
+.top a,.next a,.btn{display:inline-flex;align-items:center;min-height:44px}
+.btn,button{font:inherit;min-height:44px;padding:.5rem 1rem;border:1px solid;border-radius:.25rem;cursor:pointer;color:inherit;background:none;text-decoration:none}
+:focus-visible{outline:3px solid;outline-offset:3px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;min-width:36rem;width:100%}th,td{border:1px solid;padding:.5rem;text-align:left;vertical-align:top}
+figure{margin:1.5rem 0}.zoom{display:block;padding:0;border:0;min-height:0;cursor:zoom-in;max-width:100%}
+.cards{list-style:none;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,18rem),1fr))}
+.cards a{display:block;height:100%;border:1px solid;padding:1rem;color:inherit}
+.compare{position:relative;max-width:max-content}.compare img+img{position:absolute;inset:0;width:100%;height:100%;clip-path:inset(0 0 0 var(--cut,50%))}
+.compare input{position:absolute;inset:auto 0 0;width:100%;min-height:44px;margin:0}
+.next{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;margin-top:3rem}
+dialog{max-width:96vw;max-height:96vh;padding:.5rem;border:0;overflow:auto}dialog img{max-height:80vh;width:auto;margin:auto}dialog::backdrop{background:#000c}
+.todo{outline:2px dashed;outline-offset:2px}.draft{text-align:center;padding:.5rem;border-bottom:1px dashed}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
